@@ -1,40 +1,64 @@
-SWYNEX DATA ANALYST INTERNSHIP — TASK 02
-ANALYZE SALES AND MARGINS
+# Retail Sales & Profitability Analysis
 
-1. Overall, 483 valid transactions produced net sales of 699,180.00 and gross profit of 244,662.88; overall gross margin was 34.99%.
-2. 2026-03 had the highest monthly net sales at 150,400.00.
-3. Home generated the highest category gross profit at 68,606.18.
-4. West recorded the highest regional net sales at 195,320.00.
-5. 2026-03 had the lowest monthly gross margin at 33.13%; investigate its product/category mix and costs.
-6. 39 of 483 valid transactions were returned, giving an overall return rate of 8.07%. Returned transactions are excluded from net sales and cost as required.
+## Project Overview
+This project is part of the SWYNEX Data Analyst Internship – Task 02.
 
-DATA QUALITY AND CLEANING
-- Source rows: 525
-- Exact duplicate rows removed: 25
-- Rows remaining after deduplication: 500
-- Invalid dates after deduplication: 10
-- Missing unit_price values after deduplication: 8
-- Valid rows retained: 483
-- Category labels were trimmed and standardized to title case (for example, "home " to "Home").
+The objective of this project is to analyze retail sales performance and profitability by calculating Net Sales, Gross Profit, Gross Margin %, and Return Rate.
 
-METHOD AND ASSUMPTIONS
-- Net sales = quantity × unit_price for non-returned rows; returned rows contribute zero.
-- Cost = quantity × unit_cost for the same non-returned rows.
-- Gross profit = net sales − cost.
-- Gross margin % = gross profit / net sales; N/A when net sales is zero.
-- Return rate = returned valid transactions / all valid transactions.
-- The practice guide says returned=1 is excluded from net sales and cost. Returned valid transactions remain in the return-rate denominator.
-- Duplicate removal is based on exact full-row duplicates, not order_id alone.
-- Invalid dates and missing unit_price rows are excluded because monthly analysis or sales calculations cannot be reliably completed.
-- No imputation was performed.
+The analysis focuses on identifying monthly sales trends, category-wise profitability, and regional performance using a fictional retail sales dataset.
 
-LIMITATIONS
-- The input is a fictional practice dataset, not real client data.
-- The provided upload contains the raw Task 02 input; a separate Task 01 cleaned output was not supplied. Therefore, cleaning was performed here and documented as an explicit reproducible preprocessing step.
-- Findings describe only the supplied records and the period January–May 2026.
+## Tools & Technologies
+- Microsoft Excel
+- Python (Pandas, NumPy)
+- CSV Dataset
+- Power BI (Optional – Dashboard Visualization)
 
-FILES
-- SWYNEX_Task02_Analysis_Workbook.xlsx: KPI summary, monthly/category/region analysis, cleaned data, validation and original raw data.
-- SWYNEX_Task02_Cleaned_Data.csv: cleaned transaction-level data.
-- SWYNEX_Task02_Validation_Results.csv: three validation cases.
-- SWYNEX_Task02_Findings_and_README.txt: findings, formulas, assumptions, limitations and workflow.
+## Dataset Information
+- Dataset: Retail Sales Raw Data
+- Total Records: 525
+- Analysis Period: January–May 2026
+- Data Type: Synthetic Practice Dataset
+
+## Project Objectives
+1. Calculate Net Sales and Gross Profit.
+2. Analyze monthly sales performance.
+3. Identify category-wise profitability.
+4. Evaluate region-wise sales performance.
+5. Calculate Gross Margin Percentage and Return Rate.
+6. Perform data validation and quality checks.
+
+## Key Business Metrics
+- **Net Sales:** Quantity × Unit Price (excluding returned transactions).
+- **Cost:** Quantity × Unit Cost (excluding returned transactions).
+- **Gross Profit:** Net Sales − Cost.
+- **Gross Margin %:** Gross Profit / Net Sales × 100.
+- **Return Rate:** Returned Valid Transactions / Total Valid Transactions × 100.
+
+## Key Findings
+- Total Net Sales: 699,180.00
+- Total Gross Profit: 244,662.88
+- Gross Margin: 34.99%
+- Return Rate: 8.07%
+- Highest Monthly Sales: March 2026
+- Highest Category Gross Profit: Home
+- Highest Regional Net Sales: West
+
+## Data Cleaning & Validation
+- Removed 25 exact duplicate records.
+- Checked missing and invalid values.
+- Standardized category names.
+- Excluded invalid records from the analysis.
+- Prepared three validation cases covering normal input, empty input, and invalid input.
+
+## Deliverables
+- Analysis Workbook (Excel)
+- Cleaned Dataset (CSV)
+- Validation Results (CSV)
+- Findings and Project Documentation
+- Power BI Dashboard (if created)
+
+## Conclusion
+This project provides insights into retail sales performance and profitability. It helps identify high-performing months, profitable product categories, regional sales performance, and product return patterns.
+
+The analysis demonstrates practical skills in data cleaning, data analysis, KPI calculation, validation, and business reporting.
+
