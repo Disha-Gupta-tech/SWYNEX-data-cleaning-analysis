@@ -1,4 +1,4 @@
-# SWYNEX Task 03 – Management KPI Dashboard
+# SWYNEX – Management KPI Dashboard
 
 ## Project Overview
 This project focuses on building a Management KPI Dashboard for a simulated retail business to analyze sales performance, profitability, and regional trends.
